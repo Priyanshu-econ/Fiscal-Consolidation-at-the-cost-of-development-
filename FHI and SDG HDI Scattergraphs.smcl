@@ -1,0 +1,19 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\Poojan\OneDrive\Desktop\FHI and SDG HDI Scattergraphs.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res}15 Mar 2026, 15:16:07
+
+{com}. twoway (scatter HDIx100 FHIscore, mlabel(State) mlabsize(tiny) mlabgap(*0.1) mlabangle(30))(lfit HDIx100 FHIscore), legend(off) ytitle("HDI") xtitle("FHI")
+{res}
+{com}.  twoway (scatter SDGrank2023 FHIscore, mlabel(State) mlabsize(tiny) mlabgap(*0.1) mlabangle(30))(lfit SDGrank2023 FHIscore), legend(off) ytitle("SDG") xtitle("FHI")
+{res}
+{com}. log close
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\Poojan\OneDrive\Desktop\FHI and SDG HDI Scattergraphs.smcl
+  {txt}log type:  {res}smcl
+ {txt}closed on:  {res}15 Mar 2026, 15:17:17
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}
